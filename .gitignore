@@ -1,0 +1,30 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+.pio/build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Claude Code (agent worktrees / local config — may contain scratch copies)
+.claude/
+
+# Local secret overrides (keep real WiFi/OTA credentials out of git)
+include/secrets.h
+
+# Ralph loop control state (local to the loop worktree, never committed)
+.ralph/
+.ralphrc
